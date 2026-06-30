@@ -1,11 +1,15 @@
 # Collaborate on Word Documents with Real-Time Co-Authoring in Angular Using Redis 
-This example illustrates how to perform real-time collaborative editing or co-authoring on Word documents in an Angular application using Redis and the Syncfusion Word Processor (a.k.a) Document Editor.
 
-# Resources 
+This example illustrates how to perform real-time collaborative editing or co-authoring on Word documents in an Angular application using Redis and the Syncfusion<sup style="font-size:70%">&reg;</sup> [Angular DOCX Editor](https://www.syncfusion.com/docx-editor-sdk/angular-docx-editor?utm_source=github&utm_medium=listing&utm_campaign=github-github-documenteditor-examples) (Document Editor).
 
-- Product page: [Syncfusion® Angular Word Processor](https://www.syncfusion.com/docx-editor-sdk/angular-docx-editor)    
-- Documentation: [Syncfusion® Word Processor](https://help.syncfusion.com/document-processing/word/word-processor/angular/getting-started)   
-- Online demo: [Syncfusion® Word Processor - Demo](https://document.syncfusion.com/demos/docx-editor/angular/#/bootstrap5/document-editor/default) 
+
+# Resources
+
+- **Product page:**   [Syncfusion® Angular DOCX Editor](https://www.syncfusion.com/docx-editor-sdk/angular-docx-editor?utm_source=github&utm_medium=listing&utm_campaign=github-github-documenteditor-examples) 
+
+- **Documentation:**   [Syncfusion® Angular DOCX Editor - Documentation](https://help.syncfusion.com/document-processing/word/word-processor/angular/overview?utm_source=github&utm_medium=listing&utm_campaign=github-github-documenteditor-examples) 
+
+- **Online demo:**   [Syncfusion® Angular DOCX Editor - Online demo](https://document.syncfusion.com/demos/docx-editor/angular/#/tailwind3/document-editor/default?utm_source=github&utm_medium=listing&utm_campaign=github-github-documenteditor-examples) 
 
 # Support and feedback 
 
